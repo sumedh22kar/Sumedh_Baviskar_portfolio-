@@ -1,3 +1,8 @@
+import merchantDashboard from '../assets/brodm-merchant-dashboard.webp';
+import automationDashboard from '../assets/brodm-automation-dashboard.webp';
+import automationPage from '../assets/brodm-automation.webp';
+import storePage from '../assets/brodm-store.webp';
+
 // Everything the site says about BroDm lives here.
 // To add a GitHub link later, see `githubUrl`.
 export const brodm = {
@@ -26,6 +31,40 @@ export const brodm = {
 
   overview:
     'Small sellers handle Instagram comments, DMs, orders and payments by hand. BroDm brings these into one platform with automation, a storefront, payments and shipping.',
+
+  // To add more, put the image in src/assets, import it above and add an entry here.
+  screenshots: [
+    {
+      src: automationPage,
+      width: 1588,
+      height: 906,
+      alt: 'BroDm Instagram automation page, with one phone showing a Reel that asks for a keyword and another showing the automatic DM reply',
+      caption: 'Product page for comment and DM automation, with sample content',
+    },
+    {
+      src: storePage,
+      width: 1588,
+      height: 906,
+      alt: 'BroDm Merchant Store page, with sample cards for a paid order, a product in stock and a chat about sizes',
+      caption: 'Product page for the merchant store, with sample content',
+    },
+    {
+      src: merchantDashboard,
+      width: 1894,
+      height: 802,
+      wide: true,
+      alt: 'Merchant dashboard with cards for sales, orders, customers and stock, a 30-day sales chart, and a list of orders and conversations that need attention',
+      caption: 'Merchant dashboard: sales, orders, stock and what needs attention',
+    },
+    {
+      src: automationDashboard,
+      width: 1894,
+      height: 907,
+      wide: true,
+      alt: 'Automation dashboard with a connected Instagram account, cards for active automations, messages sent and link click rate, a daily trend chart and plan usage',
+      caption: 'Automation dashboard: connected account, message activity and plan usage',
+    },
+  ],
 
   features: [
     ['Automation', 'Keyword auto-replies and comment-to-DM automation'],

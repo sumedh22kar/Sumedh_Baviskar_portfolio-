@@ -39,6 +39,22 @@ export default function CaseStudy({ project, next }) {
           </dl>
         </section>
 
+        {project.screenshots && (
+          <section className="section">
+            <h2>Screenshots</h2>
+            <div className="shots">
+              {project.screenshots.map(({ src, width, height, alt, caption, wide }) => (
+                <figure key={src} className={wide ? 'wide' : undefined}>
+                  <a href={src} aria-label={`Open full size: ${caption}`}>
+                    <img src={src} width={width} height={height} alt={alt} loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>{caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+
         <section className="section">
           <h2>Architecture</h2>
           <ArchitectureDiagram diagram={project.diagram} />

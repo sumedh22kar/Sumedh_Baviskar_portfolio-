@@ -177,6 +177,11 @@ dt { font-weight: 650; }
 .case-hero .actions, .case-facts { margin-top: 24px; }
 .case-facts { display: flex; flex-wrap: wrap; gap: 16px 40px; }
 
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 40px; }
+.shots .wide { grid-column: 1 / -1; }
+.shots img { border: 1px solid var(--line); border-radius: 4px; }
+.shots figcaption { margin-top: 12px; color: var(--soft); }
+
 .diagram { margin-top: 40px; }
 .diagram svg { width: 100%; }
 .diagram rect { fill: var(--bg); stroke: var(--ink); stroke-width: 1.5; }
@@ -218,6 +223,7 @@ dt { font-weight: 650; }
   .hero-text { padding-block: 24px 32px; }
   h1 { font-size: clamp(4.5rem, 27vw, 9rem); }
   .pairs { grid-template-columns: 1fr; gap: 24px; }
+  .shots { grid-template-columns: minmax(0, 1fr); }
   .spec > div, .entries > li, .highlights li { grid-template-columns: minmax(0, 1fr); }
 
   .diagram svg { display: none; }
