@@ -9,6 +9,8 @@
   --orange: #ff9f1c;
   --wine: #5c1228;
   --green: #0f4f43;
+  --lime: #d3e157;
+  --blue: #1b46b8;
   --gutter: max(20px, 5vw, calc((100vw - 1320px) / 2));
   --space: clamp(56px, 8vw, 112px);
 }
@@ -134,6 +136,11 @@ h3 { font-size: 1.5rem; font-weight: 650; line-height: 1.15; }
 .services { margin-bottom: auto; padding-bottom: 36px; }
 .services li { padding-block: 9px 5px; border-top: 1px solid #ffffff4d; font-size: 1.6rem; font-weight: 600; font-stretch: 75%; line-height: 1.1; }
 .services li:last-child { border-bottom: 1px solid #ffffff4d; }
+.project-pixel { display: flex; flex-direction: column; padding-left: var(--gutter) !important; background: var(--lime); color: #141518; }
+.project-pixel .services li { border-color: #14151866; }
+.project-pixel .button { background: #141518; border-color: #141518; color: #fff; }
+.project-studio { background: var(--blue); }
+.project-studio img { margin-bottom: 36px; border-radius: 4px; }
 .project-marital { display: grid; grid-template-columns: 1fr 1fr; gap: 16px clamp(40px, 8vw, 128px); padding: clamp(36px, 4vw, 56px) var(--gutter); background: var(--wine); }
 .project-marital .project-sub { margin-bottom: 0; }
 .project-marital .actions { margin-top: 20px; }

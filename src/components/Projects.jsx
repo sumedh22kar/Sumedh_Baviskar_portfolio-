@@ -1,4 +1,5 @@
 import pglScreenshot from '../assets/promptgenlab-home.webp';
+import studioScreenshot from '../assets/ms-ai-home.webp';
 import { brodm } from '../data/brodm';
 import { quizhub } from '../data/quizhub';
 import ProjectLinks from './ProjectLinks';
@@ -75,14 +76,67 @@ export default function Projects() {
         </div>
         <div>
           <p>
-            My BCA final year project: registration, login, profiles and match browsing, built with PHP
-            and MySQL.
+            My MCA final year project. Members create a detailed profile, set what they want in a
+            partner and search for matches.
           </p>
+          <ul className="bullets">
+            <li>Registration and login with hashed passwords and PHP sessions</li>
+            <li>Profiles covering education, career, family and lifestyle, with up to four photos</li>
+            <li>Saved partner preferences such as age range, religion and education</li>
+            <li>Search by age, religion, language and location, or directly by profile ID</li>
+          </ul>
+          <p className="tags">PHP, MySQL, JavaScript, jQuery, Bootstrap</p>
           <div className="actions">
             <a className="button" href="https://github.com/sumedh22kar/Matrimony-website-">GitHub</a>
           </div>
         </div>
       </article>
+
+      <div className="project-row">
+        <article className="project project-pixel">
+          <ul className="services" aria-label="The three upscaling methods">
+            <li>Bicubic</li>
+            <li>Lanczos3</li>
+            <li>Real-ESRGAN AI</li>
+          </ul>
+          <h3>PixelPerfect</h3>
+          <p className="project-sub">Image upscaler and print tool</p>
+          <p>Enlarges an image and prepares it for a real paper size, from A5 to A3.</p>
+          <ul className="bullets">
+            <li>Three methods, from fast resizing to an AI model that runs on the GPU</li>
+            <li>Print DPI saved inside PNG and JPEG files</li>
+            <li>Size limits and a cap on parallel jobs protect the server’s memory</li>
+            <li>Backend and frontend tests, with builds checked in GitHub Actions</li>
+          </ul>
+          <p className="tags">Java 21, Spring Boot, React, Vite, Real-ESRGAN, JUnit, Vitest</p>
+          <div className="actions">
+            <a className="button" href="https://github.com/sumedh22kar/Imag-Upscaler-BroDm">GitHub</a>
+          </div>
+        </article>
+
+        <article className="project project-studio">
+          <img
+            src={studioScreenshot}
+            alt="MS Ai Digital Creator home page with the headline Creative visuals built with AI"
+            width="1280"
+            height="610"
+            loading="lazy"
+            decoding="async"
+          />
+          <h3>MS Ai Digital Creator</h3>
+          <p className="project-sub">Portfolio site for an AI image and video studio</p>
+          <ul className="bullets">
+            <li>Work is sorted into categories, and each project has its own page</li>
+            <li>Content lives in a separate GitHub repository and is pulled in at build time</li>
+            <li>Page titles, descriptions and a sitemap for search engines</li>
+          </ul>
+          <p className="tags">React, React Router, Vite, Node.js, GitHub API, Vercel</p>
+          <div className="actions">
+            <a className="button" href="https://ai-creative-portfolio-nine.vercel.app">Visit site</a>
+            <a className="button quiet" href="https://github.com/sumedh22kar/ai-creative-portfolio">GitHub</a>
+          </div>
+        </article>
+      </div>
     </section>
   );
 }
